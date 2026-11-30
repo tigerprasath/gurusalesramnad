@@ -2789,10 +2789,10 @@
       "PRODUCT_CODE": "",
       "PRODUCT_NAME": "K2 BITUCOAT",
       "PACK_SIZE": "01LTR CBY",
-      "BILLING_PRICE": 241.55,
+      "BILLING_PRICE": 241.5,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 6
+      "AVAILABLE_STOCK": 0
     },
     {
       "id": 255,
@@ -4940,6 +4940,19 @@
       "total_gst": 729.6948,
       "grand_total": 4783.5548,
       "grand_total_rounded": 4784,
+      "cancelled": false
+    },
+    {
+      "id": 162,
+      "invoice_no": "GURU/26-27/148",
+      "invoice_date": "2026-11-30T06:35:52.553Z",
+      "buyer_name": "GOLDEN MARKETING-THENI",
+      "buyer_phone": "",
+      "buyer_address": "GOLDEN MARKETING-THENI\nHall No 3, W1/287/2,\nNGO Colony, Annanji,\nTheni\nGSTIN/UIN: 33AKUPG3874G1ZV\nState Name: Tamil Nadu, Code: 33",
+      "total_billing": 1320,
+      "total_gst": 237.6,
+      "grand_total": 1557.6,
+      "grand_total_rounded": 1558,
       "cancelled": false
     }
   ],
@@ -7781,6 +7794,17 @@
       "unit_price": 40.75,
       "gst": 73.35,
       "total": 480.84999999999997
+    },
+    {
+      "id": "jfi5fan0s",
+      "invoice_id": 162,
+      "product_code": "",
+      "product_name": "K2 BITUCOAT",
+      "pack_size": "01LTR CBY",
+      "quantity": 6,
+      "unit_price": 220,
+      "gst": 237.6,
+      "total": 1557.6
     }
   ],
   "customers": [
@@ -7823,6 +7847,11 @@
       "name": "Sri Vari Traders",
       "phone": "+91 72001 15587",
       "address": "2/46, Gokale Street, Narayanapuram, Maduarai - 625014.\nGST: 33ATMPM2146A1Z4"
+    },
+    {
+      "name": "GOLDEN MARKETING-THENI",
+      "phone": "",
+      "address": "GOLDEN MARKETING-THENI\nHall No 3, W1/287/2,\nNGO Colony, Annanji,\nTheni\nGSTIN/UIN: 33AKUPG3874G1ZV\nState Name: Tamil Nadu, Code: 33"
     }
   ],
   "customerPayments": [
@@ -7859,5 +7888,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-11-23T12:18:22.847Z"
+  "lastSync": "2026-11-30T06:38:14.365Z"
 }
