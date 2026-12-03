@@ -350,7 +350,7 @@
       "BILLING_PRICE": 43.24,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 155
+      "AVAILABLE_STOCK": 130
     },
     {
       "id": 33,
@@ -383,7 +383,7 @@
       "BILLING_PRICE": 213.78,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 60
+      "AVAILABLE_STOCK": 48
     },
     {
       "id": 36,
@@ -911,7 +911,7 @@
       "BILLING_PRICE": 77.65,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 1
+      "AVAILABLE_STOCK": 24
     },
     {
       "id": 84,
@@ -977,7 +977,7 @@
       "BILLING_PRICE": 40.75,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 10
+      "AVAILABLE_STOCK": 60
     },
     {
       "id": 90,
@@ -999,7 +999,7 @@
       "BILLING_PRICE": 40.75,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 0
+      "AVAILABLE_STOCK": 40
     },
     {
       "id": 92,
@@ -2033,7 +2033,7 @@
       "BILLING_PRICE": 244.85,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 0
+      "AVAILABLE_STOCK": 16
     },
     {
       "id": 186,
@@ -5045,6 +5045,19 @@
       "grand_total": 4294.964,
       "grand_total_rounded": 4295,
       "cancelled": false
+    },
+    {
+      "id": 170,
+      "invoice_no": "GURU/26-27/156",
+      "invoice_date": "2026-12-03T06:36:37.508Z",
+      "buyer_name": "KUPERA PAINTS",
+      "buyer_phone": "",
+      "buyer_address": "36, Devipattinam Road, Kenikarai, Ramnad. GST.NO 33AUYPK6494Q1ZC",
+      "total_billing": 9193.96,
+      "total_gst": 1654.9128,
+      "grand_total": 10848.8728,
+      "grand_total_rounded": 10849,
+      "cancelled": false
     }
   ],
   "invoiceItems": [
@@ -8028,6 +8041,50 @@
       "unit_price": 40.75,
       "gst": 146.7,
       "total": 961.6999999999999
+    },
+    {
+      "id": "775xilcj1",
+      "invoice_id": 170,
+      "product_code": "",
+      "product_name": "K2 POLYCRETE",
+      "pack_size": "01LTR CBY",
+      "quantity": 16,
+      "unit_price": 244.85,
+      "gst": 705.168,
+      "total": 4622.768
+    },
+    {
+      "id": "28grz6wqo",
+      "invoice_id": 170,
+      "product_code": "",
+      "product_name": "K2 KRACKSEAL PASTE",
+      "pack_size": "01KG PU",
+      "quantity": 12,
+      "unit_price": 213.78,
+      "gst": 461.7648,
+      "total": 3027.1248
+    },
+    {
+      "id": "aviqyx0s0",
+      "invoice_id": 170,
+      "product_code": "",
+      "product_name": "K2 KRACK SEAL",
+      "pack_size": "01KG PU",
+      "quantity": 25,
+      "unit_price": 43.24,
+      "gst": 194.57999999999998,
+      "total": 1275.58
+    },
+    {
+      "id": "3wlbpw43x",
+      "invoice_id": 170,
+      "product_code": "",
+      "product_name": "K2 COLORFIL TJF (WHITE)",
+      "pack_size": "01KG PU",
+      "quantity": 40,
+      "unit_price": 40.75,
+      "gst": 293.4,
+      "total": 1923.3999999999999
     }
   ],
   "customers": [
@@ -8111,5 +8168,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-03T06:06:36.532Z"
+  "lastSync": "2026-12-03T06:37:37.802Z"
 }
