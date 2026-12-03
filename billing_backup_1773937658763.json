@@ -350,7 +350,7 @@
       "BILLING_PRICE": 43.24,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 5
+      "AVAILABLE_STOCK": 155
     },
     {
       "id": 33,
@@ -383,7 +383,7 @@
       "BILLING_PRICE": 213.78,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 10
+      "AVAILABLE_STOCK": 60
     },
     {
       "id": 36,
@@ -2682,7 +2682,7 @@
       "BILLING_PRICE": 303.756,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 3
+      "AVAILABLE_STOCK": 12
     },
     {
       "id": 245,
@@ -2704,7 +2704,7 @@
       "BILLING_PRICE": 345.144,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 6
+      "AVAILABLE_STOCK": 15
     },
     {
       "id": 247,
@@ -8111,5 +8111,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-03T05:04:54.096Z"
+  "lastSync": "2026-12-03T06:06:36.532Z"
 }
