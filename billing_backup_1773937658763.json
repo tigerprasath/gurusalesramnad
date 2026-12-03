@@ -383,7 +383,7 @@
       "BILLING_PRICE": 213.78,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 8
+      "AVAILABLE_STOCK": 10
     },
     {
       "id": 36,
@@ -878,7 +878,7 @@
       "BILLING_PRICE": 94.13,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 14
+      "AVAILABLE_STOCK": 7
     },
     {
       "id": 81,
@@ -2704,7 +2704,7 @@
       "BILLING_PRICE": 345.144,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 9
+      "AVAILABLE_STOCK": 6
     },
     {
       "id": 247,
@@ -4953,6 +4953,97 @@
       "total_gst": 237.6,
       "grand_total": 1557.6,
       "grand_total_rounded": 1558,
+      "cancelled": false
+    },
+    {
+      "id": 163,
+      "invoice_no": "GURU/26-27/149",
+      "invoice_date": "2026-12-03T03:51:57.636Z",
+      "buyer_name": "QUALITY COLORS",
+      "buyer_phone": "7418831122",
+      "buyer_address": "Ramanathapuram GST NO: 33EMXPS2411G1ZT",
+      "total_billing": 5130.72,
+      "total_gst": 923.5296,
+      "grand_total": 6054.2496,
+      "grand_total_rounded": 6054,
+      "cancelled": false
+    },
+    {
+      "id": 164,
+      "invoice_no": "GURU/26-27/150",
+      "invoice_date": "2026-12-03T03:53:41.036Z",
+      "buyer_name": "Basheer Tiles House",
+      "buyer_phone": "04567355818",
+      "buyer_address": "69 A2, Railway Feeder Road, Ramanathapuram 623501 GSTIN: 33CAFPS9890B1ZF",
+      "total_billing": 658.91,
+      "total_gst": 118.60379999999999,
+      "grand_total": 777.5138,
+      "grand_total_rounded": 778,
+      "cancelled": false
+    },
+    {
+      "id": 165,
+      "invoice_no": "GURU/26-27/151",
+      "invoice_date": "2026-12-03T04:02:18.956Z",
+      "buyer_name": "DEEN HARDWARES",
+      "buyer_phone": "9487770270",
+      "buyer_address": "GH ROAD , RAMANATHAPURAM. GST: 33AHUPN4573C1Z5",
+      "total_billing": 1630,
+      "total_gst": 293.4,
+      "grand_total": 1923.4,
+      "grand_total_rounded": 1923,
+      "cancelled": false
+    },
+    {
+      "id": 166,
+      "invoice_no": "GURU/26-27/152",
+      "invoice_date": "2026-12-03T04:07:17.926Z",
+      "buyer_name": "KUPERA PAINTS",
+      "buyer_phone": "",
+      "buyer_address": "36, Devipattinam Road, Kenikarai, Ramnad. GST.NO 33AUYPK6494Q1ZC",
+      "total_billing": 6482.96,
+      "total_gst": 1166.9328,
+      "grand_total": 7649.8928,
+      "grand_total_rounded": 7650,
+      "cancelled": false
+    },
+    {
+      "id": 167,
+      "invoice_no": "GURU/26-27/153",
+      "invoice_date": "2026-12-03T04:09:10.509Z",
+      "buyer_name": "Abirami Hardwares",
+      "buyer_phone": "9843660507",
+      "buyer_address": "Vandikara Street, Ramanathapuram GST.NO: 33AOOPK6050L1ZO",
+      "total_billing": 2070.864,
+      "total_gst": 372.75552,
+      "grand_total": 2443.61952,
+      "grand_total_rounded": 2444,
+      "cancelled": false
+    },
+    {
+      "id": 168,
+      "invoice_no": "GURU/26-27/154",
+      "invoice_date": "2026-12-03T04:13:53.540Z",
+      "buyer_name": "KTRR PANDIAN PAINTS ELECTRICALS",
+      "buyer_phone": "9843260505",
+      "buyer_address": "19/44 V S SALAI KILAKARAI, RAMANATHAPURAM-623517 GSTIN: 33AJYPP5770B2ZU",
+      "total_billing": 3600.7920000000004,
+      "total_gst": 648.14256,
+      "grand_total": 4248.934560000001,
+      "grand_total_rounded": 4249,
+      "cancelled": false
+    },
+    {
+      "id": 169,
+      "invoice_no": "GURU/26-27/155",
+      "invoice_date": "2026-12-03T04:17:28.664Z",
+      "buyer_name": "Sri Kamatchi Tiles & Electrical",
+      "buyer_phone": "9443404982",
+      "buyer_address": "N.H.Road, Uchippuli. 623534 GSTIN: 33BTGPK7489B1ZL",
+      "total_billing": 3639.8,
+      "total_gst": 655.164,
+      "grand_total": 4294.964,
+      "grand_total_rounded": 4295,
       "cancelled": false
     }
   ],
@@ -7805,6 +7896,138 @@
       "unit_price": 220,
       "gst": 237.6,
       "total": 1557.6
+    },
+    {
+      "id": "m6fe1mylk",
+      "invoice_id": 163,
+      "product_code": "",
+      "product_name": "K2 KRACKSEAL PASTE",
+      "pack_size": "01KG PU",
+      "quantity": 24,
+      "unit_price": 213.78,
+      "gst": 923.5296,
+      "total": 6054.2496
+    },
+    {
+      "id": "tpfds6kys",
+      "invoice_id": 164,
+      "product_code": "",
+      "product_name": "K2 MULTI CLEAN",
+      "pack_size": "01LTR CBY",
+      "quantity": 7,
+      "unit_price": 94.13,
+      "gst": 118.60379999999999,
+      "total": 777.5138
+    },
+    {
+      "id": "002g7bnl5",
+      "invoice_id": 165,
+      "product_code": "",
+      "product_name": "K2 COLORFIL TJF (WHITE)",
+      "pack_size": "01KG PU",
+      "quantity": 20,
+      "unit_price": 40.75,
+      "gst": 146.7,
+      "total": 961.6999999999999
+    },
+    {
+      "id": "bl3zysrki",
+      "invoice_id": 165,
+      "product_code": "",
+      "product_name": "K2 COLORFIL TJF (IVORY)",
+      "pack_size": "01KG PU",
+      "quantity": 20,
+      "unit_price": 40.75,
+      "gst": 146.7,
+      "total": 961.6999999999999
+    },
+    {
+      "id": "scfntbtg3",
+      "invoice_id": 166,
+      "product_code": "",
+      "product_name": "K2 KRACKSEAL PASTE",
+      "pack_size": "01KG PU",
+      "quantity": 12,
+      "unit_price": 213.78,
+      "gst": 461.7648,
+      "total": 3027.1248
+    },
+    {
+      "id": "rnygfu1uk",
+      "invoice_id": 166,
+      "product_code": "",
+      "product_name": "K2 POLYCRETE",
+      "pack_size": "01LTR CBY",
+      "quantity": 16,
+      "unit_price": 244.85,
+      "gst": 705.168,
+      "total": 4622.768
+    },
+    {
+      "id": "26agji1o8",
+      "invoice_id": 167,
+      "product_code": "",
+      "product_name": "K2 BRUSHGARD WHITE",
+      "pack_size": "03KG CBY",
+      "quantity": 6,
+      "unit_price": 345.144,
+      "gst": 372.75552,
+      "total": 2443.6195199999997
+    },
+    {
+      "id": "birwgka5o",
+      "invoice_id": 168,
+      "product_code": "",
+      "product_name": "K2 KRACKSEAL PASTE",
+      "pack_size": "01KG PU",
+      "quantity": 12,
+      "unit_price": 213.78,
+      "gst": 461.7648,
+      "total": 3027.1248
+    },
+    {
+      "id": "qggu8eyjw",
+      "invoice_id": 168,
+      "product_code": "",
+      "product_name": "K2 BRUSHGARD WHITE",
+      "pack_size": "03KG CBY",
+      "quantity": 3,
+      "unit_price": 345.144,
+      "gst": 186.37776,
+      "total": 1221.8097599999999
+    },
+    {
+      "id": "37ah9n26g",
+      "invoice_id": 169,
+      "product_code": "",
+      "product_name": "K2 KRACKSEAL PASTE",
+      "pack_size": "01KG PU",
+      "quantity": 12,
+      "unit_price": 213.78,
+      "gst": 461.7648,
+      "total": 3027.1248
+    },
+    {
+      "id": "94i49tqac",
+      "invoice_id": 169,
+      "product_code": "",
+      "product_name": "K2 KRACK SEAL",
+      "pack_size": "01KG PU",
+      "quantity": 6,
+      "unit_price": 43.24,
+      "gst": 46.6992,
+      "total": 306.13919999999996
+    },
+    {
+      "id": "y2lk3p4fb",
+      "invoice_id": 169,
+      "product_code": "",
+      "product_name": "K2 COLORFIL TJF (WHITE)",
+      "pack_size": "01KG PU",
+      "quantity": 20,
+      "unit_price": 40.75,
+      "gst": 146.7,
+      "total": 961.6999999999999
     }
   ],
   "customers": [
@@ -7888,5 +8111,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-11-30T06:38:14.365Z"
+  "lastSync": "2026-12-03T04:18:16.765Z"
 }
