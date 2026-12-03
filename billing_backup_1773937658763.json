@@ -383,7 +383,7 @@
       "BILLING_PRICE": 213.78,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 48
+      "AVAILABLE_STOCK": 24
     },
     {
       "id": 36,
@@ -5058,6 +5058,19 @@
       "grand_total": 10848.8728,
       "grand_total_rounded": 10849,
       "cancelled": false
+    },
+    {
+      "id": 171,
+      "invoice_no": "GURU/26-27/157",
+      "invoice_date": "2026-12-03T12:02:18.967Z",
+      "buyer_name": "QUALITY COLORS",
+      "buyer_phone": "7418831122",
+      "buyer_address": "Ramanathapuram GST NO: 33EMXPS2411G1ZT",
+      "total_billing": 5130.72,
+      "total_gst": 923.5296,
+      "grand_total": 6054.2496,
+      "grand_total_rounded": 6054,
+      "cancelled": false
     }
   ],
   "invoiceItems": [
@@ -8085,6 +8098,17 @@
       "unit_price": 40.75,
       "gst": 293.4,
       "total": 1923.3999999999999
+    },
+    {
+      "id": "yuj46okcy",
+      "invoice_id": 171,
+      "product_code": "",
+      "product_name": "K2 KRACKSEAL PASTE",
+      "pack_size": "01KG PU",
+      "quantity": 24,
+      "unit_price": 213.78,
+      "gst": 923.5296,
+      "total": 6054.2496
     }
   ],
   "customers": [
@@ -8168,5 +8192,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-03T06:37:37.802Z"
+  "lastSync": "2026-12-03T12:03:33.225Z"
 }
