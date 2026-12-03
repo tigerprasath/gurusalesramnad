@@ -4958,7 +4958,7 @@
     {
       "id": 163,
       "invoice_no": "GURU/26-27/149",
-      "invoice_date": "2026-12-03T03:51:57.636Z",
+      "invoice_date": "2026-11-19T14:00:00.000Z",
       "buyer_name": "QUALITY COLORS",
       "buyer_phone": "7418831122",
       "buyer_address": "Ramanathapuram GST NO: 33EMXPS2411G1ZT",
@@ -4971,7 +4971,7 @@
     {
       "id": 164,
       "invoice_no": "GURU/26-27/150",
-      "invoice_date": "2026-12-03T03:53:41.036Z",
+      "invoice_date": "2026-11-19T14:05:00.000Z",
       "buyer_name": "Basheer Tiles House",
       "buyer_phone": "04567355818",
       "buyer_address": "69 A2, Railway Feeder Road, Ramanathapuram 623501 GSTIN: 33CAFPS9890B1ZF",
@@ -4984,7 +4984,7 @@
     {
       "id": 165,
       "invoice_no": "GURU/26-27/151",
-      "invoice_date": "2026-12-03T04:02:18.956Z",
+      "invoice_date": "2026-11-19T14:10:00.000Z",
       "buyer_name": "DEEN HARDWARES",
       "buyer_phone": "9487770270",
       "buyer_address": "GH ROAD , RAMANATHAPURAM. GST: 33AHUPN4573C1Z5",
@@ -4997,7 +4997,7 @@
     {
       "id": 166,
       "invoice_no": "GURU/26-27/152",
-      "invoice_date": "2026-12-03T04:07:17.926Z",
+      "invoice_date": "2026-11-19T14:15:00.000Z",
       "buyer_name": "KUPERA PAINTS",
       "buyer_phone": "",
       "buyer_address": "36, Devipattinam Road, Kenikarai, Ramnad. GST.NO 33AUYPK6494Q1ZC",
@@ -5010,7 +5010,7 @@
     {
       "id": 167,
       "invoice_no": "GURU/26-27/153",
-      "invoice_date": "2026-12-03T04:09:10.509Z",
+      "invoice_date": "2026-11-19T14:20:00.000Z",
       "buyer_name": "Abirami Hardwares",
       "buyer_phone": "9843660507",
       "buyer_address": "Vandikara Street, Ramanathapuram GST.NO: 33AOOPK6050L1ZO",
@@ -5023,7 +5023,7 @@
     {
       "id": 168,
       "invoice_no": "GURU/26-27/154",
-      "invoice_date": "2026-12-03T04:13:53.540Z",
+      "invoice_date": "2026-11-19T14:25:00.000Z",
       "buyer_name": "KTRR PANDIAN PAINTS ELECTRICALS",
       "buyer_phone": "9843260505",
       "buyer_address": "19/44 V S SALAI KILAKARAI, RAMANATHAPURAM-623517 GSTIN: 33AJYPP5770B2ZU",
@@ -5036,7 +5036,7 @@
     {
       "id": 169,
       "invoice_no": "GURU/26-27/155",
-      "invoice_date": "2026-12-03T04:17:28.664Z",
+      "invoice_date": "2026-11-19T14:30:00.000Z",
       "buyer_name": "Sri Kamatchi Tiles & Electrical",
       "buyer_phone": "9443404982",
       "buyer_address": "N.H.Road, Uchippuli. 623534 GSTIN: 33BTGPK7489B1ZL",
@@ -8111,5 +8111,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-03T04:18:16.765Z"
+  "lastSync": "2026-12-03T05:04:54.096Z"
 }
