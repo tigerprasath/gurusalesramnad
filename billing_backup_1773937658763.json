@@ -383,7 +383,7 @@
       "BILLING_PRICE": 213.78,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 24
+      "AVAILABLE_STOCK": 18
     },
     {
       "id": 36,
@@ -5110,6 +5110,19 @@
       "grand_total": 1554.0246,
       "grand_total_rounded": 1554,
       "cancelled": false
+    },
+    {
+      "id": 175,
+      "invoice_no": "GURU/26-27/161",
+      "invoice_date": "2026-12-05T12:52:11.247Z",
+      "buyer_name": "Abirami Hardwares",
+      "buyer_phone": "9843660507",
+      "buyer_address": "Vandikara Street, Ramanathapuram GST.NO: 33AOOPK6050L1ZO",
+      "total_billing": 1282.68,
+      "total_gst": 230.8824,
+      "grand_total": 1513.5624,
+      "grand_total_rounded": 1514,
+      "cancelled": false
     }
   ],
   "invoiceItems": [
@@ -8181,6 +8194,17 @@
       "unit_price": 146.33,
       "gst": 237.0546,
       "total": 1554.0246
+    },
+    {
+      "id": "rg3vgm50u",
+      "invoice_id": 175,
+      "product_code": "",
+      "product_name": "K2 KRACKSEAL PASTE",
+      "pack_size": "01KG PU",
+      "quantity": 6,
+      "unit_price": 213.78,
+      "gst": 230.8824,
+      "total": 1513.5624
     }
   ],
   "customers": [
@@ -8264,5 +8288,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-05T05:31:25.130Z"
+  "lastSync": "2026-12-05T13:43:41.877Z"
 }
