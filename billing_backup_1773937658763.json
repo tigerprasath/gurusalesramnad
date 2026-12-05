@@ -449,7 +449,7 @@
       "BILLING_PRICE": 146.33,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 3
+      "AVAILABLE_STOCK": 18
     },
     {
       "id": 42,
@@ -2165,7 +2165,7 @@
       "BILLING_PRICE": 280.06,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 7
+      "AVAILABLE_STOCK": 4
     },
     {
       "id": 198,
@@ -2550,7 +2550,7 @@
       "BILLING_PRICE": 45.34,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 1
+      "AVAILABLE_STOCK": 35
     },
     {
       "id": 233,
@@ -5070,6 +5070,45 @@
       "total_gst": 923.5296,
       "grand_total": 6054.2496,
       "grand_total_rounded": 6054,
+      "cancelled": false
+    },
+    {
+      "id": 172,
+      "invoice_no": "GURU/26-27/158",
+      "invoice_date": "2026-12-05T05:27:44.280Z",
+      "buyer_name": "Abirami Hardwares",
+      "buyer_phone": "9843660507",
+      "buyer_address": "Vandikara Street, Ramanathapuram GST.NO: 33AOOPK6050L1ZO",
+      "total_billing": 840.1800000000001,
+      "total_gst": 151.2324,
+      "grand_total": 991.4124,
+      "grand_total_rounded": 991,
+      "cancelled": false
+    },
+    {
+      "id": 173,
+      "invoice_no": "GURU/26-27/159",
+      "invoice_date": "2026-12-05T05:29:09.556Z",
+      "buyer_name": "MR TRADERS",
+      "buyer_phone": "",
+      "buyer_address": "61C1 R.F Road Ramanathapuram 623504 GSTIN: 33AAMFM4186H1Z2",
+      "total_billing": 1133.5,
+      "total_gst": 204.03,
+      "grand_total": 1337.53,
+      "grand_total_rounded": 1338,
+      "cancelled": false
+    },
+    {
+      "id": 174,
+      "invoice_no": "GURU/26-27/160",
+      "invoice_date": "2026-12-05T05:30:40.237Z",
+      "buyer_name": "AWINCO GLOBAL PRIVATE LIMITED",
+      "buyer_phone": "7708692157",
+      "buyer_address": "Door no: 5/387, S.no: 17/6A1A, Ramanathapuram Bypass, Pattinamkattan, Ramanathapuram.623504 GST NO: 33ABACA6161A1ZD",
+      "total_billing": 1316.97,
+      "total_gst": 237.0546,
+      "grand_total": 1554.0246,
+      "grand_total_rounded": 1554,
       "cancelled": false
     }
   ],
@@ -8109,6 +8148,39 @@
       "unit_price": 213.78,
       "gst": 923.5296,
       "total": 6054.2496
+    },
+    {
+      "id": "3y30onc8j",
+      "invoice_id": 172,
+      "product_code": "",
+      "product_name": "K2 SEAL COAT",
+      "pack_size": "01LTR CBY",
+      "quantity": 3,
+      "unit_price": 280.06,
+      "gst": 151.2324,
+      "total": 991.4124
+    },
+    {
+      "id": "efek85tr1",
+      "invoice_id": 173,
+      "product_code": "",
+      "product_name": "K2 CONFIBRE 6MM",
+      "pack_size": "125GM PU",
+      "quantity": 25,
+      "unit_price": 45.34,
+      "gst": 204.03,
+      "total": 1337.53
+    },
+    {
+      "id": "9uz2dmjy8",
+      "invoice_id": 174,
+      "product_code": "",
+      "product_name": "K2  RESIGROUT",
+      "pack_size": "500GM PU",
+      "quantity": 9,
+      "unit_price": 146.33,
+      "gst": 237.0546,
+      "total": 1554.0246
     }
   ],
   "customers": [
@@ -8192,5 +8264,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-03T12:03:33.225Z"
+  "lastSync": "2026-12-05T05:31:25.130Z"
 }
