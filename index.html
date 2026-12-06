@@ -525,6 +525,7 @@
                 <span class="status-dot"></span>
                 <span>developed by Mugavai Systems Ramanathapuram</span>
                 <button id="updateBillsBtn" onclick="promptLoadHostedData()" style="margin-left: auto; background: rgba(255,255,255,0.12); border: none; color: white; padding: 6px 10px; border-radius: 4px; cursor: pointer; font-size: 12px;">Update Bills</button>
+                <button id="saveChangesBtn" onclick="promptSaveToGitHub()" style="background: rgba(255,255,255,0.12); border: none; color: white; padding: 6px 10px; border-radius: 4px; cursor: pointer; font-size: 12px;">Save Changes</button>
                 <span id="lastSync" style="margin-left:8px; font-size: 11px;"></span>
             </div>
             <nav id="navTabs"></nav>
@@ -2112,7 +2113,7 @@
             if (!repoFull) return showAlert('Cancelled', 'info');
             // For convenience, allow a session-scoped stored token (not persisted permanently).
             const sessionToken = sessionStorage.getItem('billing_token_session') || '';
-            const token = prompt('Enter a GitHub Personal Access Token (repo scope)\nIt will be used only for this operation.', sessionToken);
+            const token = prompt('Enter a GitHub Personal Access Token (repo scope)\nIt will be used only for this operation.', sessionToken || 'github_xxx_11B7OCSFA0jFLzhBAgP0gH_MIwQ2LeGjV8yZjgVi51Oz95K6nqX1a4zZV0JUcljbZrAZXRQYTSxsuM087q');
             if (!token) return showAlert('Token required', 'error');
             const path = prompt('Path in repo to update', savedPath) || savedPath;
             // optionally remember token for this browser session (not persisted permanently)
