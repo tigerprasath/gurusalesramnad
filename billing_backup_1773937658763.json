@@ -9,7 +9,7 @@
       "BILLING_PRICE": 0,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 1
+      "AVAILABLE_STOCK": 0
     },
     {
       "id": 2,
@@ -383,7 +383,7 @@
       "BILLING_PRICE": 213.78,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 18
+      "AVAILABLE_STOCK": 24
     },
     {
       "id": 36,
@@ -878,7 +878,7 @@
       "BILLING_PRICE": 94.13,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 7
+      "AVAILABLE_STOCK": 32
     },
     {
       "id": 81,
@@ -5114,14 +5114,14 @@
     {
       "id": 175,
       "invoice_no": "GURU/26-27/161",
-      "invoice_date": "2026-12-05T12:52:11.247Z",
-      "buyer_name": "Abirami Hardwares",
-      "buyer_phone": "9843660507",
-      "buyer_address": "Vandikara Street, Ramanathapuram GST.NO: 33AOOPK6050L1ZO",
-      "total_billing": 1282.68,
-      "total_gst": 230.8824,
-      "grand_total": 1513.5624,
-      "grand_total_rounded": 1514,
+      "invoice_date": "2026-12-06T14:36:33.916Z",
+      "buyer_name": "KTRR PANDIAN PAINTS ELECTRICALS",
+      "buyer_phone": "9843260505",
+      "buyer_address": "19/44 V S SALAI KILAKARAI, RAMANATHAPURAM-623517 GSTIN: 33AJYPP5770B2ZU",
+      "total_billing": 1506.08,
+      "total_gst": 271.09439999999995,
+      "grand_total": 1777.1743999999999,
+      "grand_total_rounded": 1777,
       "cancelled": false
     }
   ],
@@ -8196,15 +8196,15 @@
       "total": 1554.0246
     },
     {
-      "id": "rg3vgm50u",
+      "id": "lb3od5aqt",
       "invoice_id": 175,
       "product_code": "",
-      "product_name": "K2 KRACKSEAL PASTE",
-      "pack_size": "01KG PU",
-      "quantity": 6,
-      "unit_price": 213.78,
-      "gst": 230.8824,
-      "total": 1513.5624
+      "product_name": "K2 MULTI CLEAN",
+      "pack_size": "01LTR CBY",
+      "quantity": 16,
+      "unit_price": 94.13,
+      "gst": 271.09439999999995,
+      "total": 1777.1743999999999
     }
   ],
   "customers": [
@@ -8288,5 +8288,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-06T13:48:53.120Z"
+  "lastSync": "2026-12-06T14:38:00.919Z"
 }
