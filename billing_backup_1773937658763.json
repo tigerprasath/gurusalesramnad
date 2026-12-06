@@ -9,7 +9,7 @@
       "BILLING_PRICE": 0,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 0
+      "AVAILABLE_STOCK": 1
     },
     {
       "id": 2,
@@ -8288,5 +8288,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-06T08:42:04.238Z"
+  "lastSync": "2026-12-06T08:43:39.283Z"
 }
