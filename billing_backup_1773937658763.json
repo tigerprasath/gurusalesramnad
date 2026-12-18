@@ -383,7 +383,7 @@
       "BILLING_PRICE": 213.78,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 24
+      "AVAILABLE_STOCK": 12
     },
     {
       "id": 36,
@@ -5162,6 +5162,19 @@
       "grand_total": 1777.1743999999999,
       "grand_total_rounded": 1777,
       "cancelled": false
+    },
+    {
+      "id": 179,
+      "invoice_no": "GURU/26-27/165",
+      "invoice_date": "2026-12-17T10:59:00.473Z",
+      "buyer_name": "KUPERA PAINTS",
+      "buyer_phone": "",
+      "buyer_address": "36, Devipattinam Road, Kenikarai, Ramnad. GST.NO 33AUYPK6494Q1ZC",
+      "total_billing": 2565.36,
+      "total_gst": 461.7648,
+      "grand_total": 3027.1248,
+      "grand_total_rounded": 3027,
+      "cancelled": false
     }
   ],
   "invoiceItems": [
@@ -8299,6 +8312,17 @@
       "unit_price": 94.13,
       "gst": 271.09439999999995,
       "total": 1777.1743999999999
+    },
+    {
+      "id": "li1xdsbzs",
+      "invoice_id": 179,
+      "product_code": "",
+      "product_name": "K2 KRACKSEAL PASTE",
+      "pack_size": "01KG PU",
+      "quantity": 12,
+      "unit_price": 213.78,
+      "gst": 461.7648,
+      "total": 3027.1248
     }
   ],
   "customers": [
@@ -8382,5 +8406,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-11T05:33:18.925Z"
+  "lastSync": "2026-12-18T04:13:57.036Z"
 }
