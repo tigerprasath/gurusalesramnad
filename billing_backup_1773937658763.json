@@ -878,7 +878,7 @@
       "BILLING_PRICE": 94.13,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 16
+      "AVAILABLE_STOCK": 8
     },
     {
       "id": 81,
@@ -5201,6 +5201,19 @@
       "grand_total": 3027.1248,
       "grand_total_rounded": 3027,
       "cancelled": false
+    },
+    {
+      "id": 182,
+      "invoice_no": "GURU/26-27/168",
+      "invoice_date": "2026-12-24T08:11:55.042Z",
+      "buyer_name": "N.C.S.Sundaram Stores",
+      "buyer_phone": "9443150670",
+      "buyer_address": "64, Swami Vivekananda Salai, Ramanathapuram 623501 GSTIN: 33ABTPR6372E1Z9",
+      "total_billing": 1297.04,
+      "total_gst": 233.4672,
+      "grand_total": 1530.5072,
+      "grand_total_rounded": 1531,
+      "cancelled": false
     }
   ],
   "invoiceItems": [
@@ -8393,6 +8406,28 @@
       "unit_price": 213.78,
       "gst": 461.7648,
       "total": 3027.1248
+    },
+    {
+      "id": "m1ejcesrw",
+      "invoice_id": 182,
+      "product_code": "",
+      "product_name": "K2 MULTI CLEAN",
+      "pack_size": "01LTR CBY",
+      "quantity": 8,
+      "unit_price": 94.13,
+      "gst": 135.54719999999998,
+      "total": 888.5871999999999
+    },
+    {
+      "id": "nyn7gh9ur",
+      "invoice_id": 182,
+      "product_code": "",
+      "product_name": "K2 MULTI CLEAN",
+      "pack_size": "500ML PU",
+      "quantity": 10,
+      "unit_price": 54.4,
+      "gst": 97.92,
+      "total": 641.92
     }
   ],
   "customers": [
@@ -8476,5 +8511,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-22T15:33:37.047Z"
+  "lastSync": "2026-12-24T14:24:38.004Z"
 }
