@@ -449,7 +449,7 @@
       "BILLING_PRICE": 146.33,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 18
+      "AVAILABLE_STOCK": 9
     },
     {
       "id": 42,
@@ -2033,7 +2033,7 @@
       "BILLING_PRICE": 244.85,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 84
+      "AVAILABLE_STOCK": 68
     },
     {
       "id": 186,
@@ -5213,6 +5213,32 @@
       "total_gst": 233.4672,
       "grand_total": 1530.5072,
       "grand_total_rounded": 1531,
+      "cancelled": false
+    },
+    {
+      "id": 183,
+      "invoice_no": "GURU/26-27/169",
+      "invoice_date": "2026-12-25T05:21:40.229Z",
+      "buyer_name": "AWINCO GLOBAL PRIVATE LIMITED",
+      "buyer_phone": "7708692157",
+      "buyer_address": "Door no: 5/387, S.no: 17/6A1A, Ramanathapuram Bypass, Pattinamkattan, Ramanathapuram.623504 GST NO: 33ABACA6161A1ZD",
+      "total_billing": 1316.97,
+      "total_gst": 237.0546,
+      "grand_total": 1554.0246,
+      "grand_total_rounded": 1554,
+      "cancelled": false
+    },
+    {
+      "id": 184,
+      "invoice_no": "GURU/26-27/170",
+      "invoice_date": "2026-12-25T05:22:53.283Z",
+      "buyer_name": "KUPERA PAINTS",
+      "buyer_phone": "",
+      "buyer_address": "36, Devipattinam Road, Kenikarai, Ramnad. GST.NO 33AUYPK6494Q1ZC",
+      "total_billing": 3917.6,
+      "total_gst": 705.168,
+      "grand_total": 4622.768,
+      "grand_total_rounded": 4623,
       "cancelled": false
     }
   ],
@@ -8428,6 +8454,28 @@
       "unit_price": 54.4,
       "gst": 97.92,
       "total": 641.92
+    },
+    {
+      "id": "n3wuyl2gj",
+      "invoice_id": 183,
+      "product_code": "",
+      "product_name": "K2  RESIGROUT",
+      "pack_size": "500GM PU",
+      "quantity": 9,
+      "unit_price": 146.33,
+      "gst": 237.0546,
+      "total": 1554.0246
+    },
+    {
+      "id": "hnixxp2h9",
+      "invoice_id": 184,
+      "product_code": "",
+      "product_name": "K2 POLYCRETE",
+      "pack_size": "01LTR CBY",
+      "quantity": 16,
+      "unit_price": 244.85,
+      "gst": 705.168,
+      "total": 4622.768
     }
   ],
   "customers": [
@@ -8511,5 +8559,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-24T14:24:38.004Z"
+  "lastSync": "2026-12-25T05:23:37.423Z"
 }
