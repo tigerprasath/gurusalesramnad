@@ -383,7 +383,7 @@
       "BILLING_PRICE": 213.78,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 24
+      "AVAILABLE_STOCK": 12
     },
     {
       "id": 36,
@@ -999,7 +999,7 @@
       "BILLING_PRICE": 40.75,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 40
+      "AVAILABLE_STOCK": 20
     },
     {
       "id": 92,
@@ -5240,6 +5240,32 @@
       "grand_total": 4622.768,
       "grand_total_rounded": 4623,
       "cancelled": false
+    },
+    {
+      "id": 185,
+      "invoice_no": "GURU/26-27/171",
+      "invoice_date": "2026-12-26T13:08:57.932Z",
+      "buyer_name": "KTRR PANDIAN PAINTS ELECTRICALS",
+      "buyer_phone": "9843260505",
+      "buyer_address": "19/44 V S SALAI KILAKARAI, RAMANATHAPURAM-623517 GSTIN: 33AJYPP5770B2ZU",
+      "total_billing": 2565.36,
+      "total_gst": 461.7648,
+      "grand_total": 3027.1248,
+      "grand_total_rounded": 3027,
+      "cancelled": false
+    },
+    {
+      "id": 186,
+      "invoice_no": "GURU/26-27/172",
+      "invoice_date": "2026-12-26T13:10:13.849Z",
+      "buyer_name": "DEEN HARDWARES",
+      "buyer_phone": "9487770270",
+      "buyer_address": "GH ROAD , RAMANATHAPURAM. GST: 33AHUPN4573C1Z5",
+      "total_billing": 815,
+      "total_gst": 146.7,
+      "grand_total": 961.7,
+      "grand_total_rounded": 962,
+      "cancelled": false
     }
   ],
   "invoiceItems": [
@@ -8476,6 +8502,28 @@
       "unit_price": 244.85,
       "gst": 705.168,
       "total": 4622.768
+    },
+    {
+      "id": "cqntuq1gi",
+      "invoice_id": 185,
+      "product_code": "",
+      "product_name": "K2 KRACKSEAL PASTE",
+      "pack_size": "01KG PU",
+      "quantity": 12,
+      "unit_price": 213.78,
+      "gst": 461.7648,
+      "total": 3027.1248
+    },
+    {
+      "id": "pf1jy6t5z",
+      "invoice_id": 186,
+      "product_code": "",
+      "product_name": "K2 COLORFIL TJF (IVORY)",
+      "pack_size": "01KG PU",
+      "quantity": 20,
+      "unit_price": 40.75,
+      "gst": 146.7,
+      "total": 961.6999999999999
     }
   ],
   "customers": [
@@ -8559,5 +8607,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-25T05:23:37.423Z"
+  "lastSync": "2026-12-26T13:10:55.789Z"
 }
