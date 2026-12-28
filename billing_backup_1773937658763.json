@@ -2704,7 +2704,7 @@
       "BILLING_PRICE": 345.144,
       "GST_AMOUNT": null,
       "DEALER_PRICE": null,
-      "AVAILABLE_STOCK": 15
+      "AVAILABLE_STOCK": 9
     },
     {
       "id": 247,
@@ -5265,6 +5265,19 @@
       "total_gst": 146.7,
       "grand_total": 961.7,
       "grand_total_rounded": 962,
+      "cancelled": false
+    },
+    {
+      "id": 187,
+      "invoice_no": "GURU/26-27/173",
+      "invoice_date": "2026-12-28T04:29:16.553Z",
+      "buyer_name": "Shree alagarmalaiyan paints",
+      "buyer_phone": "",
+      "buyer_address": "Paramakudi",
+      "total_billing": 2070.864,
+      "total_gst": 372.75552,
+      "grand_total": 2443.61952,
+      "grand_total_rounded": 2444,
       "cancelled": false
     }
   ],
@@ -8524,6 +8537,17 @@
       "unit_price": 40.75,
       "gst": 146.7,
       "total": 961.6999999999999
+    },
+    {
+      "id": "bsxd952z0",
+      "invoice_id": 187,
+      "product_code": "",
+      "product_name": "K2 BRUSHGARD WHITE",
+      "pack_size": "03KG CBY",
+      "quantity": 6,
+      "unit_price": 345.144,
+      "gst": 372.75552,
+      "total": 2443.6195199999997
     }
   ],
   "customers": [
@@ -8607,5 +8631,5 @@
       "note": "paid"
     }
   ],
-  "lastSync": "2026-12-26T13:10:55.789Z"
+  "lastSync": "2026-12-28T04:30:43.935Z"
 }
